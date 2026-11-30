@@ -6,6 +6,15 @@ reads the `[X.Y.Z]` sections of [`CHANGELOG`](CHANGELOG); keep both in step.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.2.35] - 2026-11-30
+
+### Changed
+
+- Billing replaces the Collab plan with Premium, Pro with more AI and storage
+  at $25 a seat; Collab comes with Pro, and the Collab access columns and the
+  Collab plan price secrets are dropped.
+- Database migrations 000784 and 000785 run automatically on start.
+
 ## [0.2.34] - 2026-11-28
 
 ### Changed

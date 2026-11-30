@@ -167,6 +167,12 @@
 * No database migrations; iPhone builds are not part of this package
 * Keep the pinned Cloudron base, all five Cloudron patches unchanged, verified STARTTLS, the loopback-only realtime gateway, SSO, mailbox routing and help-center domain support
 
+[0.2.35]
+* Update opendesk to upstream commit 8bea79d
+* Billing: the Collab plan is replaced by Premium, Pro with more AI and storage at $25 a seat, and Collab now comes with Pro; the Collab access columns and the Collab plan price secrets are dropped
+* Include database migrations 000784 and 000785, applied automatically on start
+* Keep the pinned Cloudron base, all five Cloudron patches unchanged, verified STARTTLS, the loopback-only realtime gateway, SSO, mailbox routing and help-center domain support
+
 [0.2.34]
 * Update opendesk to upstream commit 98e211f
 * Import people from a CSV file with field mapping and duplicate handling, export them by selection or filter, and send one message to many customers from the People list
