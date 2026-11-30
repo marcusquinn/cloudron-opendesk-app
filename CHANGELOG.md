@@ -10,9 +10,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
-- Billing replaces the Collab plan with Premium, Pro with more AI and storage
-  at $25 a seat; Collab comes with Pro, and the Collab access columns and the
-  Collab plan price secrets are dropped.
+- Upstream opendesk Cloud billing replaces the Collab plan with Premium, Pro
+  with more AI and storage at $25 a seat; Collab comes with Pro, and the Collab
+  access columns and the Collab plan price secrets are dropped. This package
+  does not enable Stripe billing.
 - Database migrations 000784 and 000785 run automatically on start.
 
 ## [0.2.34] - 2026-11-28
