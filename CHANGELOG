@@ -167,6 +167,12 @@
 * No database migrations; iPhone builds are not part of this package
 * Keep the pinned Cloudron base, all five Cloudron patches unchanged, verified STARTTLS, the loopback-only realtime gateway, SSO, mailbox routing and help-center domain support
 
+[0.2.36]
+* Update opendesk to upstream commit 200d822
+* Mail has a page header and a centred list of two-line rows led by the sender's picture; the open email's actions are named and replying is in one field
+* No database migrations
+* Keep the pinned Cloudron base, all five Cloudron patches unchanged, verified STARTTLS, the loopback-only realtime gateway, SSO, mailbox routing and help-center domain support
+
 [0.2.35]
 * Update opendesk to upstream commit 8bea79d
 * Upstream opendesk Cloud billing: the Collab plan is replaced by Premium, Pro with more AI and storage at $25 a seat, and Collab now comes with Pro; the Collab access columns and the Collab plan price secrets are dropped. This package does not enable Stripe billing

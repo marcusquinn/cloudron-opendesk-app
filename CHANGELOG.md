@@ -6,6 +6,14 @@ reads the `[X.Y.Z]` sections of [`CHANGELOG`](CHANGELOG); keep both in step.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.2.36] - 2026-12-01
+
+### Changed
+
+- Update opendesk to upstream commit 200d822: Mail gets a page header and a
+  centred list of two-line rows led by the sender's picture, the open email's
+  actions are named, and replying is in one field. No database migrations.
+
 ## [0.2.35] - 2026-11-30
 
 ### Changed
