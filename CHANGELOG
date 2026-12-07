@@ -167,6 +167,12 @@
 * No database migrations; iPhone builds are not part of this package
 * Keep the pinned Cloudron base, all five Cloudron patches unchanged, verified STARTTLS, the loopback-only realtime gateway, SSO, mailbox routing and help-center domain support
 
+[0.2.38]
+* Update opendesk to upstream commit a1260a3
+* A member can ask at Send for an automatic follow-up when nobody replies, write their own follow-up text in a dialog from the Send menu, and see what a scheduled follow-up will say in its conversation
+* Include database migration 000787, applied automatically on start
+* Keep the pinned Cloudron base, all five Cloudron patches unchanged, verified STARTTLS, the loopback-only realtime gateway, SSO, mailbox routing and help-center domain support
+
 [0.2.37]
 * Update opendesk to upstream commit da63c8f
 * The chat widget can set ticket fields from the host page with opendesk("ticket") and tells the page when a visitor starts a chat

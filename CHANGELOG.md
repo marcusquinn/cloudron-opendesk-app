@@ -6,6 +6,14 @@ reads the `[X.Y.Z]` sections of [`CHANGELOG`](CHANGELOG); keep both in step.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.2.38] - 2026-12-07
+
+### Changed
+
+- Update opendesk to upstream commit a1260a3: a member can ask at Send for an
+  automatic follow-up when nobody replies, with their own follow-up texts.
+  Includes database migration 000787, applied automatically on start.
+
 ## [0.2.37] - 2026-12-04
 
 ### Changed
