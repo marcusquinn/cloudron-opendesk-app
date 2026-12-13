@@ -301,3 +301,6 @@
 * Include database migrations 000720 to 000730, applied automatically on start; iPhone builds are not part of this package
 * Post-install message and setup guide: the admin panel signs in with email, an opendesk password and a two-factor code, so a Cloudron sign-in account turns on two-factor and sets a password with Forgot password first; revoke an admin who leaves with opendesk-cli admin revoke, since that password works without Cloudron
 * Keep the pinned Cloudron base, all five Cloudron patches unchanged, verified STARTTLS, the loopback-only realtime gateway, SSO, mailbox routing and help-center domain support
+
+[0.2.39]
+* Update opendesk to upstream commit af7068b
