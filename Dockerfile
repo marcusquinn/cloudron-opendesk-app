@@ -85,7 +85,10 @@ FROM cloudron/base:6.0.1@sha256:7b1e729960c3ca312d26e886917ba89483241bba0219ff29
 ARG OPENDESK_COMMIT
 LABEL org.opencontainers.image.source="https://github.com/marcusquinn/cloudron-opendesk-app"
 
-RUN apt-get update \
+# The base image ships a packages.redis.io apt source whose signing key is not
+# installed (NO_PUBKEY 1DAFBC586C45B649); this app does not use Redis packages.
+RUN rm -f /etc/apt/sources.list.d/redis.list \
+    && apt-get update \
     && apt-get install -y --no-install-recommends libncurses6 libsctp1 nginx openssl supervisor \
     && rm -rf /var/lib/apt/lists/* /etc/nginx/sites-enabled/default
 
