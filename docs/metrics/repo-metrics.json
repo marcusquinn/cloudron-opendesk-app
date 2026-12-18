@@ -1,7 +1,7 @@
 {
   "schema": "aidevops.repo-metrics.v1",
   "schema_version": 1,
-  "generated_at": "2026-12-14T20:58:24Z",
+  "generated_at": "2026-12-18T05:24:01Z",
   "tool": {
     "name": "aidevops repo-metrics",
     "version": "1.0.0"
@@ -12,8 +12,8 @@
   },
   "summary": {
     "source_files": 33,
-    "code": 5247,
-    "comments": 155,
+    "code": 5248,
+    "comments": 157,
     "blanks": 551,
     "languages": 7,
     "dependencies": 0
@@ -25,7 +25,7 @@
       "code": 2855,
       "comments": 0,
       "blanks": 0,
-      "percentage": 54.41,
+      "percentage": 54.4,
       "color": "#292929"
     },
     {
@@ -34,7 +34,7 @@
       "code": 1764,
       "comments": 0,
       "blanks": 476,
-      "percentage": 33.62,
+      "percentage": 33.61,
       "color": "#083fa1"
     },
     {
@@ -58,10 +58,10 @@
     {
       "name": "Dockerfile",
       "files": 1,
-      "code": 74,
-      "comments": 19,
+      "code": 75,
+      "comments": 21,
       "blanks": 11,
-      "percentage": 1.41,
+      "percentage": 1.43,
       "color": "#384d54"
     },
     {
