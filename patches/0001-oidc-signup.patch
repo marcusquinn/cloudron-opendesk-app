@@ -35,4 +35,4 @@ Cloudron user sign in without an invitation.
 +	return on && provider == "oidc"
 +}
 +
- func insertIdentity(ctx context.Context, tx pgx.Tx, uid uuid.UUID, id *fedIdentity) error {
+ func (s *svc) insertIdentity(ctx context.Context, tx pgx.Tx, uid uuid.UUID, id *fedIdentity) error {
