@@ -6,6 +6,9 @@ password registration) plus OIDC_SIGNUP_ENABLED=true lets every permitted
 Cloudron user sign in without an invitation.
 
 --- a/internal/core/oauth.go
+diff --git a/internal/core/oauth.go b/internal/core/oauth.go
+index 29ce49c3..5ba70bd8 100644
+--- a/internal/core/oauth.go
 +++ b/internal/core/oauth.go
 @@ -11,6 +11,7 @@ import (
  	"io"
@@ -15,7 +18,7 @@ Cloudron user sign in without an invitation.
  	"regexp"
  	"strconv"
  	"strings"
-@@ -553,6 +554,6 @@ func (s *svc) resolveIdentity(ctx context.Context, id *fedIdentity, redirectTo,
+@@ -624,7 +625,7 @@ func (s *svc) resolveIdentity(ctx context.Context, id *fedIdentity, redirectTo,
  				return err
  			}
  		case db.IsNotFound(err):
@@ -23,7 +26,8 @@ Cloudron user sign in without an invitation.
 +			if !s.d.Cfg.SignupEnabled && !oidcSignup(id.Provider) {
  				var invited bool
  				if err := tx.QueryRow(ctx, `SELECT EXISTS (SELECT 1 FROM invitations WHERE email = $1 AND accepted_at IS NULL AND expires_at > now())`,
-@@ -593,4 +594,12 @@ func (s *svc) resolveIdentity(ctx context.Context, id *fedIdentity, redirectTo,
+ 					id.Email).Scan(&invited); err != nil {
+@@ -668,6 +669,14 @@ func (s *svc) resolveIdentity(ctx context.Context, id *fedIdentity, redirectTo,
  	return code, errCode
  }
  
@@ -35,4 +39,6 @@ Cloudron user sign in without an invitation.
 +	return on && provider == "oidc"
 +}
 +
- func insertIdentity(ctx context.Context, tx pgx.Tx, uid uuid.UUID, id *fedIdentity) error {
+ func (s *svc) insertIdentity(ctx context.Context, tx pgx.Tx, uid uuid.UUID, id *fedIdentity) error {
+ 	var sealed []byte
+ 	clientID := ""
