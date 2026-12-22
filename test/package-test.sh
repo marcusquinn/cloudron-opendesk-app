@@ -28,11 +28,15 @@ main() {
     grep -Eq '^ARG OPENDESK_COMMIT=[0-9a-f]{40}$' Dockerfile || fail "upstream commit not pinned"
     [[ "$(jq -r .upstreamVersion CloudronManifest.json)" == "$(sed -n 's/^ARG OPENDESK_COMMIT=\(.......\).*/\1/p' Dockerfile)" ]] ||
         fail "upstreamVersion does not match OPENDESK_COMMIT"
-    if grep -E '^FROM ' Dockerfile | grep -vEq '@sha256:[0-9a-f]{64}'; then
+    if grep -vEq '@sha256:[0-9a-f]{64}' < <(grep -E '^FROM ' Dockerfile); then
         fail "every FROM image must be digest-pinned"
     fi
-    grep -Fq 'FROM cloudron/base:6.0.1@sha256:7b1e729960c3ca312d26e886917ba89483241bba0219ff292858e10d9d5768ee' Dockerfile ||
+    grep -Fq 'FROM cloudron/base:6.0.2@sha256:3b2c72e405f6e04abd52d22fc285e08710df9e6bdaef3c1850b0c27f00d5bc7b' Dockerfile ||
         fail "final stage must be the pinned Cloudron base image"
+    for file in patches/*.patch; do
+        awk '/^--- / { saw_minus = 1 } /^diff --git / && saw_minus { bad = 1 } /^+++ / { saw_minus = 0 } END { exit bad }' "$file" ||
+            fail "malformed duplicate diff header in ${file}"
+    done
     if grep -Fq '@latest' Dockerfile; then
         fail "floating @latest dependency in Dockerfile"
     fi
