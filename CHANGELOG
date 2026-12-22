@@ -307,3 +307,8 @@
 
 [0.2.40]
 * Update opendesk to upstream commit 9c58935
+
+[0.2.41]
+* Update opendesk to upstream commit 7934df2
+* Upgrade runtime base image to cloudron/base:6.0.2
+* Rebase and isolate Cloudron OIDC signup helper in patches/0001-oidc-signup.patch for upstream oauth.go compatibility
