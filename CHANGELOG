@@ -312,3 +312,8 @@
 * Update opendesk to upstream commit 7934df2
 * Upgrade runtime base image to cloudron/base:6.0.2
 * Rebase and isolate Cloudron OIDC signup helper in patches/0001-oidc-signup.patch for upstream oauth.go compatibility
+
+[0.2.42]
+* Update opendesk to upstream commit b517cba
+* Add right-to-left layout for Hebrew and Arabic text across tickets, Collab, the editor and outgoing email, plus Hebrew support in the help center and chat widget
+* Let API keys with the new members:write scope manage agents and viewers, and allow adding members without an invitation on self-hosted instances
