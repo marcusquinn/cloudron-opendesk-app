@@ -317,3 +317,8 @@
 * Update opendesk to upstream commit b517cba
 * Add right-to-left layout for Hebrew and Arabic text across tickets, Collab, the editor and outgoing email, plus Hebrew support in the help center and chat widget
 * Let API keys with the new members:write scope manage agents and viewers, and allow adding members without an invitation on self-hosted instances
+
+[0.2.43]
+* Update opendesk to upstream commit 3aeb5d4
+* Show shared mail on team pages, protect shared drafts and replies with live typing indicators, support Markdown notes from notes-only API keys, and copy a teammate's setup when inviting
+* Open Collab replies in the pinned bar, clear unread counts on reading the last message, match loading rows to the inbox, paste links without site icons, and keep RTL list markers beside text in the web app and chat widget
