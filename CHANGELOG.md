@@ -6,6 +6,18 @@ reads the `[X.Y.Z]` sections of [`CHANGELOG`](CHANGELOG); keep both in step.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.2.43] - 2026-12-25
+
+### Changed
+
+- Update opendesk to upstream commit 3aeb5d4:
+  - Show shared mail on team pages, protect shared drafts and replies with live
+    typing indicators, take Markdown notes from notes-only API keys, and copy a
+    teammate's setup when inviting.
+  - Open Collab replies in the pinned bar, clear unread counts when reading the
+    last message, match loading rows to the inbox, paste links without site
+    icons, and keep RTL list markers beside text in the web app and chat widget.
+
 ## [0.2.42] - 2026-12-24
 
 ### Changed
