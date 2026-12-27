@@ -322,3 +322,7 @@
 * Update opendesk to upstream commit 3aeb5d4
 * Show shared mail on team pages, protect shared drafts and replies with live typing indicators, support Markdown notes from notes-only API keys, and copy a teammate's setup when inviting
 * Open Collab replies in the pinned bar, clear unread counts on reading the last message, match loading rows to the inbox, paste links without site icons, and keep RTL list markers beside text in the web app and chat widget
+
+[0.2.44]
+* Update opendesk to upstream commit 8f83d77
+* Verify ARC chains on forwarded inbound mail when the receiving server does not report an ARC or composite verdict, alongside Amazon SES inbound relay deployment support

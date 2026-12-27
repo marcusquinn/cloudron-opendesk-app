@@ -6,6 +6,15 @@ reads the `[X.Y.Z]` sections of [`CHANGELOG`](CHANGELOG); keep both in step.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.2.44] - 2026-12-27
+
+### Changed
+
+- Update opendesk to upstream commit 8f83d77:
+  - Verify ARC chains on forwarded inbound mail when the receiving server does
+    not report an ARC or composite verdict, alongside Amazon SES inbound relay
+    deployment support.
+
 ## [0.2.43] - 2026-12-25
 
 ### Changed
