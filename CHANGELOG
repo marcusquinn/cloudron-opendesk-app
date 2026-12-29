@@ -326,3 +326,7 @@
 [0.2.44]
 * Update opendesk to upstream commit 8f83d77
 * Verify ARC chains on forwarded inbound mail when the receiving server does not report an ARC or composite verdict, alongside Amazon SES inbound relay deployment support
+
+[0.2.45]
+* Update opendesk to upstream commit b6b41ce
+* Update upstream Go dependencies (including go-imap/v2) and Elixir Mix dependencies

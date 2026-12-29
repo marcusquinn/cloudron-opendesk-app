@@ -6,7 +6,7 @@
 # commit with the patches in patches/, behind an internal nginx on port 8000.
 # Every stage avoids BuildKit-only syntax so Cloudron's on-server build works.
 
-ARG OPENDESK_COMMIT=8f83d77c0b07aab1a994a3f36546870e92c3936c
+ARG OPENDESK_COMMIT=b6b41ce8caff1c4fa11c750c58f6e5d476ada447
 
 # ── source: the pinned upstream checkout with the Cloudron patches applied ───
 # The Debian golang image ships git, so no unpinned package install is needed.
