@@ -6,6 +6,20 @@ reads the `[X.Y.Z]` sections of [`CHANGELOG`](CHANGELOG); keep both in step.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.2.46] - 2026-12-30
+
+### Changed
+
+- Update opendesk to upstream commit 20e3353:
+  - Support changing sign-in email via a verification link in the web app and
+    admin panel, add Hebrew translation with right-to-left layouts, allow
+    per-member ticket details ordering, and add custom HTTP ticket panel icons.
+  - Improve Collab mail (background sending, inline recipient fixes, replying
+    to or forwarding earlier messages, contact suggestions), notification
+    controls (`NOTIFY_EMAIL_PER_TICKET`, message quoting, holding new-ticket
+    alerts until mail sorting), Ollie handoff switches, chat widget "Talk to a
+    person" toggle, and WCAG AA contrast updates.
+
 ## [0.2.45] - 2026-12-29
 
 ### Changed
