@@ -330,3 +330,8 @@
 [0.2.45]
 * Update opendesk to upstream commit b6b41ce
 * Update upstream Go dependencies (including go-imap/v2) and Elixir Mix dependencies
+
+[0.2.46]
+* Update opendesk to upstream commit 20e3353
+* Support changing sign-in email via a verification link, Hebrew translation with RTL layouts across the agent app and admin panel, per-member ticket details ordering, and custom HTTP ticket panel icons
+* Improve Collab mail (background sending, inline recipient editing, reply/forward on earlier messages, contact suggestions), notification controls (per-ticket email, message quoting, hold until mail sorting), Ollie handoff switches, and WCAG AA contrast
