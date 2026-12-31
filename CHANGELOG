@@ -335,3 +335,8 @@
 * Update opendesk to upstream commit 20e3353
 * Support changing sign-in email via a verification link, Hebrew translation with RTL layouts across the agent app and admin panel, per-member ticket details ordering, and custom HTTP ticket panel icons
 * Improve Collab mail (background sending, inline recipient editing, reply/forward on earlier messages, contact suggestions), notification controls (per-ticket email, message quoting, hold until mail sorting), Ollie handoff switches, and WCAG AA contrast
+
+[0.2.47]
+* Update opendesk to upstream commit a816c71
+* Add email code/link sign-in on a redesigned sign-in page, one-prompt AI agent connection with selectable mail accounts, and AI draft forwarding with attachments
+* Show articles, procedures and tools used by AI answers on the ticket timeline (including tool failures), and clear ticket notifications once closed, solved, answered or taken
