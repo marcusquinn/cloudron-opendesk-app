@@ -6,6 +6,20 @@ reads the `[X.Y.Z]` sections of [`CHANGELOG`](CHANGELOG); keep both in step.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.2.47] - 2026-12-31
+
+### Changed
+
+- Update opendesk to upstream commit a816c71:
+  - Add email code and magic-link sign-in on a redesigned sign-in page,
+    one-prompt AI agent connection/sign-up with selectable mail accounts, and
+    forwarding mail drafts with attachments (including AI-assisted draft
+    sending with confirmation).
+  - Show the articles, procedures and tools an AI answer used on the ticket
+    timeline (including when a tool failed), and clear a ticket's notifications
+    once it is closed, solved, answered or taken so badges reflect only items
+    needing attention.
+
 ## [0.2.46] - 2026-12-30
 
 ### Changed
