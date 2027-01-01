@@ -340,3 +340,7 @@
 * Update opendesk to upstream commit a816c71
 * Add email code/link sign-in on a redesigned sign-in page, one-prompt AI agent connection with selectable mail accounts, and AI draft forwarding with attachments
 * Show articles, procedures and tools used by AI answers on the ticket timeline (including tool failures), and clear ticket notifications once closed, solved, answered or taken
+
+[0.2.48]
+* Update opendesk to upstream commit f26e5f3
+* Give every ticket a state from new to finished with custom statuses, sidebar counts per status, and a status filter in the web app and on iPhone
