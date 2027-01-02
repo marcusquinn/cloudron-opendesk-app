@@ -6,6 +6,22 @@ reads the `[X.Y.Z]` sections of [`CHANGELOG`](CHANGELOG); keep both in step.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.2.49] - 2027-01-02
+
+### Changed
+
+- Update opendesk to upstream commit 01e9e4b:
+  - Send Resend mailboxes through Resend's API so replies keep their
+    threading headers, allow importing a mailbox's older email as closed
+    tickets, support multiple domains per company with automatic contact
+    matching, and deduplicate group-forwarded mailbox copies.
+  - Let the chat agent read pictures visitors send with vision-capable models
+    (server-side OCR requires Tesseract, which is not bundled in this image),
+    allow chat visitors to sign out and keep/merge chats after verifying a
+    known address, open AI mail drafts for review when a check reason is
+    supplied, and keep ticket row statuses clear of labels and waiting time in
+    narrow lists.
+
 ## [0.2.48] - 2027-01-01
 
 ### Changed
