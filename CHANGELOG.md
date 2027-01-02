@@ -15,11 +15,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
     threading headers, allow importing a mailbox's older email as closed
     tickets, support multiple domains per company with automatic contact
     matching, and deduplicate group-forwarded mailbox copies.
-  - Let the chat agent read pictures visitors send (as images or via
-    server-side OCR), allow chat visitors to sign out and keep/merge chats
-    after verifying a known address, open AI mail drafts for review when a
-    check reason is supplied, and keep ticket row statuses clear of labels and
-    waiting time in narrow lists.
+  - Let the chat agent read pictures visitors send with vision-capable models
+    (server-side OCR requires Tesseract, which is not bundled in this image),
+    allow chat visitors to sign out and keep/merge chats after verifying a
+    known address, open AI mail drafts for review when a check reason is
+    supplied, and keep ticket row statuses clear of labels and waiting time in
+    narrow lists.
 
 ## [0.2.48] - 2027-01-01
 
