@@ -344,3 +344,8 @@
 [0.2.48]
 * Update opendesk to upstream commit f26e5f3
 * Give every ticket a state from new to finished with custom statuses, sidebar counts per status, and a status filter in the web app and on iPhone
+
+[0.2.49]
+* Update opendesk to upstream commit 01e9e4b
+* Send Resend mailboxes through Resend's API to keep threading headers, import older mailbox emails as closed tickets, support multiple domains per company with automatic contact matching, and deduplicate group-forwarded copies
+* Let the chat agent read visitor pictures (vision or server-side OCR), allow chat visitors to sign out and keep/merge chats on verified addresses, open AI mail drafts for review when a check reason is given, and fix narrow ticket row status layout
